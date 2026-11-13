@@ -63,9 +63,9 @@ Execution on 2026-10-28 against saucedemo.com: 19 tests, 16 passed and 3 expecte
 
 ## Related projects
 
-- [Manual testing on ParaBank](https://github.com/trip-rich-15/manual_test_case)
-- [API testing on Restful-Booker](https://github.com/trip-rich-15/booker-api-testing)
+- [Manual testing on ParaBank](https://github.com/MTRIPODI15/manual_test_case)
+- [API testing on Restful-Booker](https://github.com/MTRIPODI15/booker-api-testing)
 
 ## Author
 
-Richard Tripodi - Manual QA | Functional Analyst | API Testing & Test Automation | richardtripodi15@gmail.com
+Matias Tripodi – Manual QA | Functional Analyst – Banking and Fintech | Email: matiasrtripodi@gmail.com
